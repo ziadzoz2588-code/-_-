@@ -1,0 +1,284 @@
+Enter<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 Happy Birthday Ahmed 🎂</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a0a0a;
+            /* 👇 حط رابط صورتك هنا بدل كدة */
+            background-image: url('https://img.imgdd.com/0438c91b-635e-414e-8624-b68f78a136f1.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            font-family: 'Arial', 'Tahoma', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* طبقة تعتيم عشان النص يبان */
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            width: 100%;
+            height: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            padding: 20px;
+            max-width: 90%;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ffaa00;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px #ff6600;
+        }
+
+        .age-counter {
+            font-size: 1.8rem;
+            background: rgba(255, 100, 0, 0.7);
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            backdrop-filter: blur(4px);
+        }
+
+        .message {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 25px;
+            border-radius: 25px;
+            border: 2px solid #ffaa44;
+            backdrop-filter: blur(5px);
+            margin-bottom: 30px;
+        }
+
+        /* الزر البديل لكلمة LOVE */
+        .birthday-btn {
+            background: linear-gradient(45deg, #ff6600, #ffcc00);
+            border: none;
+            padding: 18px 35px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            color: #2c0a00;
+            font-family: inherit;
+            margin: 20px 0;
+            box-shadow: 0 0 20px rgba(255, 100, 0, 0.5);
+        }
+
+        .birthday-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 35px rgba(255, 100, 0, 0.9);
+        }
+
+        /* العناصر المتساقطة (رموز عيد الميلاد) */
+        .falling-item {
+            position: fixed;
+            top: -60px;
+            z-index: 999;
+            pointer-events: none;
+            font-size: 30px;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* رسالة عند الضغط */
+        .hidden-message {
+            background: #ffaa33;
+            color: #3b1e00;
+            padding: 15px;
+            border-radius: 20px;
+            margin-top: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: inline-block;
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+
+        /* إعدادات الموسيقى */
+        audio {
+            display: none;
+        }
+
+        /* ممنوع الأزرق */
+        *:focus {
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="overlay"></div>
+<div class="content">
+    <h1>🎉 Happy Birthday Ahmed 🎂</h1>
+    
+    <!-- عداد السن التلقائي (18 سنة النهاردة) -->
+    <div class="age-counter" id="ageDisplay">🎈 18 سنة 🎈</div>
+<!--
+    <div class="message">
+        🎂 كُلَّ سنة وإنت طيب يا أحـمـد 🎂<br>
+        النهاردة يومك.. كملت 18 سنة ولسه قدامك أحلى الأيام 🥳<br>
+        ربنا يحفظك ويخليك لصحابك وأهلك، ويكتب لك كل فرحة 🤍<br>
+        "دوس على الزر الجاي.. هاتفرج على حاجة حلوة 😎🔥"
+    </div>
+-->
+
+<p style="color: peachpuff; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 30px; border-radius: 20px; line-height: 2; text-align: center; font-size: 19px; border: 1px solid rgba(255, 255, 255, 0.2); box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); direction: rtl;">
+    يا مية مسا على الرجولة<br>، النهاردة مش أي يوم ده يوم ميلاد الشق <span style="color: #ffcc00 ;font-weight: bold;">أحمد</span>.. 🎂 <br>
+    رسمياً يا زميلي بقيت 18 سنة يعني دخلت دنيا الكبار وبقيت في السليم،<br>
+    ولسه اللي جاي أحلى وأقوى بكتير يا بطل.. 🥳 <br>
+    يا <span style="color: #ffcc00; font-weight: bold;">أحمد</span> إنت عارف إنك أخ قبل ما تكون صاحب🫂،<br> وربنا يديم الضحكة واللمة الحلوة اللي إنت دايماً منورها بوجودك.. 😂 <br>
+    يا رب السنة دي تكون سنة السعد عليك 💖،<br> تحقق فيها كل اللي بتحلم بيه في دراستك وتوصل لأعلى المراتب 🫠🤲
+    ربنا يحفظك ويخليك لأهلك ولينا🤲 🫶، <br>وتعيش دايماً في فرحة وراحة بال وماتشوفش غير كل خير يا غالي..🫸 🌟 
+    جهز نفسك بقى عشان اللي جاي تقيل❤️‍🔥<br>، والاحتفال المرة دي غير أي مرة تانية عشان إنت تستاهل كل حاجة حلوة في الدنيا 🎊 🎊.. 😎🔥 
+    
+</p>
+
+
+    <!-- الزر الجديد -->
+    <button class="birthday-btn" id="celebrateBtn">🎁 دوس هنا ياقلبي 『 ÄḶ.ḊЁḶṚ 』 🎁</button>
+
+    <div id="popupMsg" class="hidden-message"></div>
+</div>
+
+<!-- مصدر الموسيقى (موسيقى عيد ميلاد فرحة بدون حقوق) -->
+<audio id="birthdayAudio" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    <!-- تقدر تغير الرابط فوق بأي أغنية عيد ميلاد تحبها، او تحط رابط أغنية من جهازك -->
+</audio>
+
+<script>
+    // 1. التأكد من السن (18 سنة تلقائي)
+    const birthYear = 2006;  // عشان كمل 18 سنة في 2024 (ضبط حسب تاريخ اليوم)
+    const currentYear = new Date().getFullYear();
+    let age = currentYear - birthYear;
+    // لو لسه عيد ميلاده مجاش في السنه دي نخليه 17 (لكن النهاردا هو اليوم نفسه فخلاص)
+    // بما انك قلت كمل 18 النهاردة، هخلي السن يظهر 18 بغض النظر عن الحسبة
+    age = 18; 
+    document.getElementById('ageDisplay').innerHTML = `🎂 ${age} سنة كاملة النهاردة 🎂`;
+
+    // 2. عناصر التساقط والاحتفال والموسيقى
+    const btn = document.getElementById('celebrateBtn');
+    const audioPlayer = document.getElementById('birthdayAudio');
+    let isPlaying = false; // عشان الموسيقى متشتغلش اكتر من مرة
+
+    // رموز عيد الميلاد (مفيش قلوب بس رموز فرحة)
+    const birthdayEmojis = ['🎂', '🎈', '🎁', '🎉', '🥳', '🎊', '✨', '🍰', '🧁', '🎆', '🎇', '🍾'];
+
+    // دالة إنشاء رموز متساقطة
+    function createFallingItem() {
+        const item = document.createElement('div');
+        item.classList.add('falling-item');
+        const randomEmoji = birthdayEmojis[Math.floor(Math.random() * birthdayEmojis.length)];
+        item.innerHTML = randomEmoji;
+        item.style.left = Math.random() * 100 + 'vw';
+        // مدة سقوط مختلفة لكل عنصر
+        const duration = Math.random() * 2 + 2; // من 2 لـ 4 ثواني
+        item.style.animationDuration = duration + 's';
+        item.style.fontSize = (Math.random() * 30 + 20) + 'px'; // حجم بين 20 و 50
+        document.body.appendChild(item);
+
+        // إزالة العنصر بعد انتهاء السقوط عشان ما يتراكمش
+        setTimeout(() => {
+            item.remove();
+        }, duration * 1000);
+    }
+
+    // دالة تشغيل وابل من الرموز
+    let fallingInterval;
+    function startCelebration() {
+        // لو في تكرار قديم نوقفه ونبدأ من جديد عشان ما يتضاعفش
+        if (fallingInterval) clearInterval(fallingInterval);
+        // ننزل رموز بشكل سريع (كل 150 مللي ثانية)
+        fallingInterval = setInterval(createFallingItem, 150);
+        
+        // نخلي التساقط يستمر لمدة 8 ثواني بعدين يهدى شوية
+        setTimeout(() => {
+            if (fallingInterval) clearInterval(fallingInterval);
+            // بعد ما يوقف التساقط السريع، نخلي فيه رموز خفيفة كل نص ثانية لمدة ثانيتين كخاتمة
+            const finalInterval = setInterval(createFallingItem, 400);
+            setTimeout(() => {
+                clearInterval(finalInterval);
+            }, 3000);
+        }, 8000);
+    }
+
+    // دالة تشغيل الموسيقى (لأول مرة)
+    function playMusic() {
+        if (!isPlaying) {
+            audioPlayer.play().catch(e => console.log("الموسيقى متشغلتش، ممكن تحتاج تتفاعل مع الصفحة أولاً"));
+            isPlaying = true;
+        }
+    }
+
+    // عند الضغط على الزر
+    btn.addEventListener('click', () => {
+        // ابدأ الرموز المتساقطة
+        startCelebration();
+        // شغل الموسيقى
+        playMusic();
+        
+        // اظهر رسالة منبثقة لطيفة
+        const msgDiv = document.getElementById('popupMsg');
+        msgDiv.innerHTML = '🎉 كل سنة وإنت طيب يا أحمد! عقبال 100 سنة 🎉 😂🔥';
+        msgDiv.style.opacity = '1';
+        
+        // اختفاء الرسالة بعد 4 ثواني
+        setTimeout(() => {
+            msgDiv.style.opacity = '0';
+        }, 4000);
+        
+        // إضافة تأثير اهتزاز للزر
+        btn.style.transform = 'scale(0.95)';
+        setTimeout(() => {
+            btn.style.transform = 'scale(1)';
+        }, 200);
+    });
+
+    // اختياري: لو عايز تمنع سقوط الرموز قبل ما يدوس على الزر، مش هنعمل حاجة.
+    // وللتأكد ان مفيش لون ازرق في اي مكان
+    console.log("🎈 صفحة عيد ميلاد أحمد جاهزة - مبروك 18 سنة 🎈");
+</script>
+</body>
+</html>
+
